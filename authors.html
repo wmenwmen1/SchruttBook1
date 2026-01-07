@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authors - Gerdesmeier & Schrutt</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .author-card {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+
+        @media (min-width: 768px) {
+            .author-card {
+                flex-direction: row;
+                gap: 4rem;
+            }
+
+            .author-card.reverse {
+                flex-direction: row-reverse;
+            }
+
+            .author-card>* {
+                flex: 1;
+            }
+        }
+
+        .author-img-container {
+            position: relative;
+            width: 14rem;
+            height: 14rem;
+            border-radius: 9999px;
+            padding: 0.5rem;
+            background-color: white;
+            box-shadow: 0 25px 50px -12px rgba(12, 74, 110, 0.25);
+        }
+
+        .author-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="flex justify-between items-center" style="height: 4rem;">
+                <div class="flex items-center gap-2">
+                    <div
+                        style="background-color: var(--brand-500); padding: 0.375rem; border-radius: 0.5rem; color: white;">
+                        <i data-lucide="book-open" width="20"></i>
+                    </div>
+                    <a href="index.html"
+                        style="font-family: var(--font-serif); font-weight: 700; font-size: 1.125rem; color: var(--slate-800);">
+                        Gerdesmeier & Schrutt
+                    </a>
+                </div>
+
+                <div class="desktop-menu flex gap-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="authors.html" class="nav-link active">Authors</a>
+                    <a href="content.html" class="nav-link">Book Content</a>
+                </div>
+
+                <a href="authors-de.html" class="lang-toggle">
+                    <i data-lucide="globe" width="16"></i>
+                    <span style="font-weight: 600; font-size: 0.75rem; letter-spacing: 0.05em;">EN</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow animate-fade-in-up" style="padding-top: 5rem; padding-bottom: 5rem;">
+
+        <div
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: hidden; pointer-events: none; z-index: -1;">
+            <div class="blob"
+                style="top: 10%; left: 5%; width: 24rem; height: 24rem; background-color: rgba(224, 242, 254, 0.4);">
+            </div>
+            <div class="blob"
+                style="bottom: 10%; right: 5%; width: 24rem; height: 24rem; background-color: rgba(239, 246, 255, 0.6); animation-delay: 3s;">
+            </div>
+        </div>
+
+        <div class="container" style="max-width: 64rem;"> <!-- max-w-5xl -->
+            <div class="text-center" style="margin-bottom: 5rem;">
+                <h1
+                    style="font-size: 3rem; font-weight: 700; margin-bottom: 1.5rem; display: inline-block; position: relative;">
+                    About the Authors
+                    <div
+                        style="position: absolute; bottom: -0.75rem; left: 25%; right: 25%; height: 4px; background: linear-gradient(to right, transparent, var(--brand-500), transparent); border-radius: 9999px; opacity: 0.6;">
+                    </div>
+                </h1>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 4rem;">
+                <!-- Author 1 -->
+                <div class="author-card">
+                    <div style="display: flex; justify-content: center;">
+                        <div style="position: relative;">
+                            <!-- Rings -->
+                            <div
+                                style="position: absolute; inset: 0; border: 1px solid var(--slate-200); border-radius: 9999px; transform: scale(1.1);">
+                            </div>
+                            <div
+                                style="position: absolute; inset: 0; border: 1px solid var(--brand-100); border-radius: 9999px; transform: scale(1.25); opacity: 0.5;">
+                            </div>
+
+                            <div class="author-img-container">
+                                <img src="./Images/Gerdesmeier_Hoch.jpg" alt="Dieter Gerdesmeier" class="author-img">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center lg:text-left">
+                        <h2
+                            style="font-size: 1.875rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--slate-900);">
+                            Dieter Gerdesmeier</h2>
+                        <p style="font-size: 1.125rem; color: var(--slate-600); line-height: 1.75; font-weight: 300;">
+                            Worked in various departments of the Deutsche Bundesbank before joining the European Central
+                            Bank (ECB) in 1998. Since March 2007, he has acted as Secretary to the Monetary Policy
+                            Committee in the ECB. He holds an honorary professorship at the Frankfurt School of Finance
+                            & Management.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Author 2 -->
+                <div class="author-card reverse">
+                    <div style="display: flex; justify-content: center;">
+                        <div style="position: relative;">
+                            <!-- Rings -->
+                            <div
+                                style="position: absolute; inset: 0; border: 1px solid var(--slate-200); border-radius: 9999px; transform: scale(1.1);">
+                            </div>
+                            <div
+                                style="position: absolute; inset: 0; border: 1px solid var(--brand-100); border-radius: 9999px; transform: scale(1.25); opacity: 0.5;">
+                            </div>
+
+                            <div class="author-img-container">
+                                <img src="./Images/author_1.png" alt="Leo Th. Schrutt" class="author-img">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center lg:text-left">
+                        <h2
+                            style="font-size: 1.875rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--slate-900);">
+                            Leo Th. Schrutt</h2>
+                        <p style="font-size: 1.125rem; color: var(--slate-600); line-height: 1.75; font-weight: 300;">
+                            Is considered one of the leading experts in investment banking in Switzerland. He worked for
+                            the Swiss National Bank and held top management positions at the Swiss Bank Corporation, the
+                            Union Bank of Switzerland, and the Julius Baer Group, where he was responsible for Asset
+                            Management and Research. He holds several board positions, advises international
+                            institutions, and holds a professorship at the University of Liechtenstein.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p
+                style="color: var(--slate-500); font-size: 0.875rem; font-style: italic; font-family: var(--font-serif);">
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> Frankfurt School Verlag. All rights reserved.
+            </p>
+            <p style="color: var(--slate-400); font-size: 0.75rem; margin-top: 0.5rem;">
+                Central Banks and Financial Markets – An Integrated Perspective
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
